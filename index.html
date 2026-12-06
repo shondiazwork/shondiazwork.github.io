@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width,initial-scale=1" name="viewport"/>
+        <title>
+            Shona Diaz | Digital Portfolio
+        </title>
+        <link href="style.css" rel="stylesheet"/>
+    </head>
+    <body>
+        <a class="skip-link" href="#main-content">
+            Skip to content
+        </a>
+        <!-- Animated background canvas -->
+        <canvas aria-hidden="true" id="space">
+        </canvas>
+        <!-- Navigation bar and CV button -->
+        <header>
+            <a class="logo" href="#home">
+                S.
+            </a>
+            <button aria-controls="main-nav" aria-expanded="false" aria-label="Toggle navigation" class="menu">
+                ☰
+            </button>
+            <nav id="main-nav">
+                <a href="#home">
+                    Home
+                </a>
+                <a href="#projects">
+                    Projects
+                </a>
+                <a href="#about">
+                    About me
+                </a>
+                <a href="#skills">
+                    Skills
+                </a>
+                <a href="#experience">
+                    Experience
+                </a>
+                <a href="#contact">
+                    Contact
+                </a>
+            </nav>
+            <a class="pill nav-cv"
+                    href="assets/resume.pdf"
+                    download="Shane-Cruz-Resume.pdf">
+                    Download Resume ↗
+                    </a>
+        </header>
+        <main id="main-content" tabindex="-1">
+            
+            <!-- HOME — Hero introduction and V2 portrait frame -->
+            <section class="hero" id="home">
+                <div class="reveal">
+                    <div class="eyebrow hero-kicker">
+                        ●   ASPIRING UI/UX DESIGNER
+                    </div>
+                    <p>
+                        Hi, I'm Shonashirin R. Diaz
+                    </p>
+                    <h1>
+                        I design with
+                        <br/>
+                        <span class="gradient">
+                            intention.
+                        </span>
+                    </h1>
+                    <p>
+                        Quiet ideas. Thoughtful details.
+                        <br/>
+                        Meaningful digital experiences.
+                    </p>
+                    
+                    <div class="eyebrow hero-role">
+                        DESIGNER / CREATIVE
+                    </div>
+                    <div class="social">
+                        <a href="https://github.com/shondiazwork"
+                            target="_blank"
+                                rel="noopener noreferrer">
+                                    GitHub ↗
+                                    </a>
+                        <button aria-disabled="true" data-placeholder="LinkedIn" title="LinkedIn not provided yet">
+                            LinkedIn ↗
+                        </button>
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=shondiazwork@gmail.com"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            Email ↗
+                            </a>
+                    </div>
+                </div>
+                <div class="portrait">
+                    <div class="glass">
+                        
+                        <!-- CHANGE PHOTO: replace the src below with your image path. -->
+                            <img class="profile-image" src="assets/profile.png" alt="Shane Cruz portrait placeholder">
+                        <small>
+                            
+                        </small>
+                    </div>
+                </div>
+                <a aria-label="Explore certificates" class="scroll-cue" href="#certificates">
+                    ↓
+                </a>
+            </section>
+
+            <!-- CERTIFICATES — Certificate gallery displayed on Home -->
+            <section id="certificates">
+                <div class="eyebrow">
+                    Certificates / Continuous learning
+                </div>
+                <h2>
+                    Always exploring.
+                </h2>
+                <p class="intro">
+                    Certificates of completion and participation.
+                </p>
+                <div class="credential-grid with-preview">
+                    <article class="certificate certificate-card" data-cert="0">
+                        <button aria-label="View AWS Cloud Practitioner Essentials certificate details" class="credential-art" data-cert-open="0" type="button">
+                            
+                            <!-- CHANGE CERTIFICATE IMAGE: edit this src only. -->
+                            <img class="certificate-image" src="assets/certificates/aws.png" alt="AWS certificate image placeholder">
+                            <span class="credential-index">
+                                01
+                            </span>
+                        </button>
+                        <div class="credential-copy">
+                            <small>
+                                01 / COMPLETION · OCTOBER 8, 2026
+                            </small>
+                            <h3>
+                                AWS Cloud Practitioner Essentials
+                            </h3>
+                            <p>
+                                AWS Training and Certification
+                            </p>
+                            <span class="credential-tag">
+                                Certificate of Completion
+                            </span>
+                            <button class="cert-action" data-cert-open="0" type="button">
+                                View certificate ↗
+                            </button>
+                        </div>
+                    </article>
+                    <article class="certificate certificate-card" data-cert="1">
+                        <button aria-label="View GenZync 2026: Understanding the Consumer of the Future, Navigating the New Global Marketplace certificate details" class="credential-art" data-cert-open="1" type="button">
+                           
+                            <!-- CHANGE CERTIFICATE IMAGE: edit this src only. -->
+                            <img class="certificate-image" src="assets/certificates/genzync.png" alt="GenZync certificate image placeholder">
+                            <span class="credential-index">
+                                02
+                            </span>
+                        </button>
+                        <div class="credential-copy">
+                            <small>
+                                02 / PARTICIPATION · AUGUST 16, 2026
+                            </small>
+                            <h3>
+                                GenZync 2026
+                            </h3>
+                            <p class="cert-subtitle">
+                                Understanding the Consumer of the Future, Navigating the New Global Marketplace
+                            </p>
+                            <p>
+                                Polytechnic University of the Philippines
+                            </p>
+                            <span class="credential-tag">
+                                Certificate of Participation
+                            </span>
+                            <button class="cert-action" data-cert-open="1" type="button">
+                                View certificate ↗
+                            </button>
+                        </div>
+                    </article>
+                </div>
+                <p class="micro">
+                    Certificate previews
+                </p>
+            </section>
+
+            <!-- PROJECTS — Dedicated project showcases -->
+            <section id="projects">
+                <div class="eyebrow">
+                    Selected work
+                </div>
+                <h2>
+                    A selection of work
+                    <br/>
+                    shaped by curiosity.
+                </h2>
+                <p>
+                    A collection of academic and personal projects where I explore UI/UX, web design, and thoughtful digital experiences.
+                </p>
+                <div class="worklist">
+                    <article class="workrow">
+                        <div>
+                            <div class="eyebrow">
+                                01 / CAPSTONE · MOBILE UI
+                            </div>
+                            <h3>
+                                E-VOTE System
+                            </h3>
+                            <p>
+                                A digital voting platform designed for clarity and accessibility.
+                            </p>
+                            <p class="facts">
+                                ORGANIZATION: DILIMAN COLLEGE — COMMONWEALTH CAMPUS
+                                <br/>
+                                SUBJECT: CAPSTONE
+                                <br/>
+                                YEAR: 2026
+                            </p>
+                            <button class="pill" data-project="1">
+                                View project details ↗
+                            </button>
+                        </div>
+                        <div class="workpreview device-stage mobile-stage">
+                            <div class="device mobile-device">
+                                <img alt="E-VOTE mobile login screen" decoding="async" src="assets/projects/evote-mobile.webp"/>
+                            </div>
+                            <span class="stage-label">
+                                MOBILE INTERFACE
+                            </span>
+                        </div>
+                    </article>
+                    <article class="workrow">
+                        <div>
+                            <div class="eyebrow">
+                                02 / UI/UX · RESPONSIVE WEBSITE
+                            </div>
+                            <h3>
+                                Kaventra Café
+                            </h3>
+                            <p>
+                                A café website concept designed to create a warm and inviting digital experience.
+                            </p>
+                            <p class="facts">
+                                ORGANIZATION: DILIMAN COLLEGE — COMMONWEALTH CAMPUS
+                                <br/>
+                                SUBJECT: TECHNOPRENEURSHIP
+                                <br/>
+                                YEAR: 2026
+                            </p>
+                            <button class="pill" data-project="0">
+                                View project details ↗
+                            </button>
+                        </div>
+                        <div class="workpreview device-stage cafe-stage">
+                            <div class="device desktop-device">
+                                <img alt="Kaventra Café desktop homepage" decoding="async" src="assets/projects/kaventra-desktop.webp"/>
+                            </div>
+                            <div class="device cafe-phone">
+                                <img alt="Kaventra Café mobile homepage" class="kav-mobile" decoding="async" src="assets/projects/kaventra-mobile.webp"/>
+                            </div>
+                            <span class="stage-label">
+                                DESKTOP + MOBILE
+                            </span>
+                        </div>
+                    </article>
+                    <article class="workrow">
+                        <div>
+                            <div class="eyebrow">
+                                03 / UI/UX · WEB SYSTEM
+                            </div>
+                            <h3>
+                                Library Management System
+                            </h3>
+                            <p>
+                                A system designed to simplify book tracking, borrowing, returns and record management.
+                            </p>
+                            <p class="facts">
+                                ORGANIZATION: DILIMAN COLLEGE — COMMONWEALTH CAMPUS
+                                <br/>
+                                SUBJECT: WEB SYSTEMS AND TECHNOLOGIES
+                                <br/>
+                                YEAR: 2025
+                            </p>
+                            <button class="pill" data-project="2">
+                                View project details ↗
+                            </button>
+                        </div>
+                        <div class="workpreview device-stage desktop-stage">
+                            <div class="device desktop-device">
+                                <img alt="Library Management System login screen" decoding="async" src="assets/projects/library-desktop.webp"/>
+                            </div>
+                            <span class="stage-label">
+                                DESKTOP INTERFACE
+                            </span>
+                        </div>
+                    </article>
+                </div>
+                <div class="closing">
+                    Always exploring. Always creating.
+                </div>
+            </section>
+
+            <!-- ABOUT — Personal introduction -->
+            <section class="about" id="about">
+                <div>
+                    <div class="eyebrow">
+                        02 / About me
+                    </div>
+                    <h2>
+                        Designing with purpose,
+                        <br/>
+                        <em>
+                            thinking with intention.
+                        </em>
+                    </h2>
+                    <p>
+                        I'm an aspiring UI/UX designer focused on creating thoughtful, intuitive, and meaningful digital experiences.
+                    </p>
+                    <p>
+                        I believe good design doesn't need to be loud. It should feel clear, intentional, and effortless to use.
+                    </p>
+                    <div class="aboutlists">
+                        <div>
+                            <div class="eyebrow">
+                                What I do
+                            </div>
+                            01　UI / UX DESIGN
+                            <br/>
+                            02　WEB DESIGN
+                            <br/>
+                            03　PROTOTYPING
+                            <br/>
+                            04　VISUAL DESIGN
+                        </div>
+                        <div>
+                            <div class="eyebrow">
+                                Tools I use
+                            </div>
+                            01　FIGMA
+                            <br/>
+                            02　ADOBE PHOTOSHOP
+                        </div>
+                    </div>
+                </div>
+                <div class="aboutvisual">
+                    <div class="portrait">
+                        <div class="glass">
+
+                            <!-- CHANGE PHOTO: replace the src below with your image path. -->
+                            <img class="profile-image" src="assets/about.png" alt="Shane Cruz portrait placeholder">
+                            <small>
+                                
+                            </small>
+                        </div>
+                    </div>
+                    <div class="eyebrow">
+                        Based in the Philippines
+                    </div>
+                    <p>
+                        Quezon City, PH
+                    </p>
+                </div>
+            </section>
+
+            <!-- SKILLS — Design and technical tools -->
+            <section id="skills">
+                <div class="eyebrow">
+                    03 / Creative toolkit
+                </div>
+                <h2>
+                    Ideas into experiences.
+                </h2>
+                <div class="skills">
+                    <div class="skill">
+                        <b>
+                            <img alt="" class="tool-icon" src="assets/icons/figma.svg"/>
+                        </b>
+                        Figma
+                        <small>
+                            Interface design &amp; prototyping
+                        </small>
+                    </div>
+                    <div class="skill">
+                        <b>
+                            <img alt="" class="tool-icon" src="assets/icons/html.svg"/>
+                        </b>
+                        HTML
+                        <small>
+                            Semantic web structure
+                        </small>
+                    </div>
+                    <div class="skill">
+                        <b>
+                            <img alt="" class="tool-icon" src="assets/icons/css.svg"/>
+                        </b>
+                        CSS
+                        <small>
+                            Responsive layouts &amp; styling
+                        </small>
+                    </div>
+                    <div class="skill">
+                        <b>
+                            <img alt="" class="tool-icon" src="assets/icons/photoshop.svg"/>
+                        </b>
+                        Photoshop
+                        <small>
+                            Image editing &amp; visual design
+                        </small>
+                    </div>
+                    <div class="skill">
+                        <b>
+                            <img alt="" class="tool-icon" src="assets/icons/wordpress.svg"/>
+                        </b>
+                        WordPress
+                        <small>
+                            Content management &amp; websites
+                        </small>
+                    </div>
+                </div>
+            </section>
+
+            <!-- EXPERIENCE — Work experience timeline -->
+            <section id="experience">
+                <div class="eyebrow">
+                    05 / Professional journey
+                </div>
+                <h2>
+                    Learning by doing.
+                </h2>
+                <p class="intro">
+                    Experience in coaching, education, teamwork and helping others develop their skills.
+                </p>
+                <div class="timeline">
+                    <article>
+                        <small>
+                            4 YEARS
+                        </small>
+                        <h3>
+                            Coach
+                        </h3>
+                        <strong>
+                            Rafael’s Taekwondo Academy
+                        </strong>
+                        <p>
+                            Guided athletes during training sessions, helped improve their skills, and encouraged teamwork and discipline.
+                        </p>
+                    </article>
+                    <article>
+                        <small>
+                            2 YEARS
+                        </small>
+                        <h3>
+                            Assistant Teacher
+                        </h3>
+                        <strong>
+                            PHINMA Saint Jude College Manila
+                        </strong>
+                        <p>
+                            Assisted in teaching activities, guided students during lessons, and supported daily classroom activities.
+                        </p>
+                    </article>
+                    <article>
+                        <small>
+                            2 YEARS
+                        </small>
+                        <h3>
+                            Coach
+                        </h3>
+                        <strong>
+                            Alpha Wolves
+                        </strong>
+                        <p>
+                            Conducted training sessions, assisted in athlete development, and promoted teamwork and sportsmanship.
+                        </p>
+                    </article>
+                </div>
+            </section>
+
+            <!-- CONTACT — Contact and social links -->
+            <section class="contact" id="contact">
+                <div class="eyebrow">
+                    05 / Get in touch
+                </div>
+                <h2>
+                    Have something in mind?
+                    <br/>
+                    Let's make it
+                    <span class="gradient">
+                        meaningful.
+                    </span>
+                </h2>
+                <p>
+                    I'm always open to thoughtful ideas, creative collaborations, and opportunities to design meaningful digital experiences.
+                </p>
+                <div class="eyebrow contactlabel">
+                    Email me
+                </div>
+                <a class="email"
+                    href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=shondiazwork@gmail.com"
+                    target="_blank"
+                    rel="noopener noreferrer">
+    shondiazwork@gmail.com ↗
+</a>
+                <div class="eyebrow contactlabel">
+                    Let’s connect
+                </div>
+                <div class="contactlinks">
+                    <button aria-disabled="true" data-placeholder="LinkedIn" title="LinkedIn not provided yet">
+                        01　 LINKEDIN ↗
+                    </button>
+                    <a href="https://github.com/shondiazwork"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                            02 GITHUB ↗
+</a>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer and back-to-top link -->
+        <footer class="footer">
+            <span>
+                S. — Designed with intention.
+            </span>
+            <a href="#home">
+                Back to top ↑
+            </a>
+        </footer>
+
+        <!-- Project details modal with desktop/mobile switching -->
+        <dialog aria-labelledby="dt" id="detail">
+            <div class="case-top">
+                <span>
+                    SELECTED WORK
+                    <span class="case-index">
+                    </span>
+                </span>
+                <button aria-label="Close project" class="close">
+                    ×
+                </button>
+            </div>
+            <div class="case-layout">
+                <div id="case-content">
+                </div>
+                <aside class="case-info">
+                    <div class="case-category">
+                    </div>
+                    <h3 id="dt">
+                    </h3>
+                    <p id="dd">
+                    </p>
+                    <div class="case-facts">
+                    </div>
+                    <div class="case-note">
+                    </div>
+                    <button class="case-next" type="button">
+                        Next project
+                        <span>
+                            ↗
+                        </span>
+                    </button>
+                </aside>
+            </div>
+        </dialog>
+
+        <!-- Certificate details modal -->
+        <dialog aria-labelledby="cert-title" id="cert-view">
+            <div class="cert-top">
+                <span>
+                    CERTIFICATE / DETAILS
+                </span>
+                <button aria-label="Close certificate" class="cert-close" type="button">
+                    ×
+                </button>
+            </div>
+            <div class="cert-stage">
+                <strong>
+                    Certificate image not yet available
+                </strong>
+                <span>
+                    The original document has not been attached.
+                </span>
+            </div>
+            <div class="cert-info">
+                <h3 id="cert-title">
+                </h3>
+                <p id="cert-issuer">
+                </p>
+                <p id="cert-date">
+                </p>
+                <button class="cert-done" type="button">
+                    Close preview
+                </button>
+            </div>
+        </dialog>
+        <script src="script.js">
+        </script>
+    </body>
+</html>
